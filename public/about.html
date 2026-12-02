@@ -1,234 +1,738 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="zh-TW" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>關於我們｜IvyBridge 領航留學</title>
-  <link rel="stylesheet" href="assets/site.css"><meta name="description" content="關於我們：美國碩士申請規劃、服務內容與留學準備資訊。">
-  
-  <!-- Structured Data / JSON-LD for Organic SEO -->
-  <!-- Tailwind CSS & Google Fonts -->
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <style>
-    /* Smooth transitions & subtle scrollbar */
-    html { scroll-behavior: smooth; }
-    ::selection { background-color: #C5A880; color: #0A2540; }
-    ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #F8FAFC; }
-    ::-webkit-scrollbar-thumb { background: #CBD5E1; border-radius: 4px; }
-    ::-webkit-scrollbar-thumb:hover { background: #94A3B8; }
-    
-    .border-subtle { border-color: rgba(226, 232, 240, 0.85); }
-    .hero-gradient { background: radial-gradient(circle at 50% 0%, rgba(235, 242, 249, 0.8) 0%, rgba(255, 255, 255, 1) 75%); }
-    .badge-gold { background-color: #FAF8F5; color: #946C2D; border: 1px solid #D8C2A5; }
-  </style>
-<meta name="robots" content="noindex, nofollow"><link rel="stylesheet" href="assets/fixes.css"><link rel="stylesheet" href="assets/editorial-pages.css"></head>
-<body class="bg-[#FFFFFF] text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-white">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>關於我們｜IvyBridge 領航留學</title>
+    <link rel="stylesheet" href="assets/site.css" />
+    <meta
+      name="description"
+      content="關於我們：美國碩士申請規劃、服務內容與留學準備資訊。"
+    />
 
-  <a href="#main-content" class="skip-link">跳至主要內容</a><aside class="preview-notice">網站預覽：案例、錄取數據、顧問資歷與服務承諾尚待品牌方核實；示意內容不代表實際成果。聯絡與預約尚未啟用。</aside><!-- TOP BAR: Quick Notice & Direct Contact -->
-  <aside aria-label="Announcement" class="bg-ivy-900 text-slate-300 text-xs py-2 px-4 border-b border-ivy-800">
-    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2">
-      <div class="flex items-center space-x-2">
-        <span class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-        <span class="font-medium text-slate-200">2027 Fall 美國碩士深度評估啟動</span>
-        <span class="text-slate-400 hidden md:inline">｜ 堅持 1:5 極致師生比，各梯次額滿即止</span>
-      </div>
-      <div class="flex items-center space-x-6 text-slate-300">
-        <button type="button" id="top-line-btn" class="hover:text-gold-400 transition flex items-center gap-1.5 focus:outline-none">
-          <svg class="w-3.5 h-3.5 text-emerald-400" viewbox="0 0 24 24" fill="currentColor"><path d="M19.365 9.863c.349.002.634.286.636.634v.013c0 4.962-4.037 9-9 9-1.282 0-2.502-.271-3.606-.759l-4.704 1.344 1.373-4.604C3.411 14.364 3 12.872 3 11.272c0-4.962 4.038-9 9-9 4.962 0 9 4.038 9 9.002v.004l-.001.004c-.002.32-.266.579-.587.581h-1.047z"></path></svg>
-          官方 LINE: @052ppkit
-        </button>
-        <span class="text-slate-600 hidden sm:inline">|</span>
-        <span class="hover:text-gold-400 transition hidden sm:inline-flex items-center gap-1">LINE 即時諮詢已開通</span>
-      </div>
-    </div>
-  </aside>
+    <!-- Structured Data / JSON-LD for Organic SEO -->
+    <!-- Tailwind CSS & Google Fonts -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <style>
+      /* Smooth transitions & subtle scrollbar */
+      html {
+        scroll-behavior: smooth;
+      }
+      ::selection {
+        background-color: #c5a880;
+        color: #0a2540;
+      }
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #f8fafc;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #94a3b8;
+      }
 
-  <!-- STICKY HEADER -->
-  <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-all duration-200">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
-      
-      <!-- LOGO -->
-      <a href="index.html" class="flex items-center space-x-3 group ib-header-brand" aria-label="IvyBridge 領航留學 — 返回首頁">
-        <div class="w-11 h-11 rounded-full bg-ivy-800 flex items-center justify-center shadow-sm overflow-hidden ib-header-crest"><img src="assets/ivybridge-collegiate-crest-from-original.jpg" alt="IvyBridge 校徽" width="44" height="44" class="block w-full h-full object-contain" decoding="async"></div>
-        <div class="flex flex-col">
-          <div class="flex items-center gap-1.5">
-            <span class="text-xl font-bold tracking-tight text-ivy-800 font-serif">IvyBridge</span>
-            <span class="text-base font-semibold text-slate-800">領航留學</span>
+      .border-subtle {
+        border-color: rgba(226, 232, 240, 0.85);
+      }
+      .hero-gradient {
+        background: radial-gradient(
+          circle at 50% 0%,
+          rgba(235, 242, 249, 0.8) 0%,
+          rgba(255, 255, 255, 1) 75%
+        );
+      }
+      .badge-gold {
+        background-color: #faf8f5;
+        color: #946c2d;
+        border: 1px solid #d8c2a5;
+      }
+    </style>
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="stylesheet" href="assets/fixes.css" />
+    <link rel="stylesheet" href="assets/editorial-pages.css" />
+  </head>
+  <body
+    class="bg-[#FFFFFF] text-slate-800 font-sans antialiased selection:bg-gold-500 selection:text-white"
+  >
+    <a href="#main-content" class="skip-link">跳至主要內容</a>
+    <aside class="preview-notice">
+      網站預覽：案例、錄取數據、顧問資歷與服務承諾尚待品牌方核實；示意內容不代表實際成果。聯絡與預約尚未啟用。
+    </aside>
+    <!-- TOP BAR: Quick Notice & Direct Contact -->
+    <aside
+      aria-label="Announcement"
+      class="bg-ivy-900 text-slate-300 text-xs py-2 px-4 border-b border-ivy-800"
+    >
+      <div
+        class="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2"
+      >
+        <div class="flex items-center space-x-2">
+          <span
+            class="inline-block w-2 h-2 rounded-full bg-emerald-400 animate-pulse"
+          ></span>
+          <span class="font-medium text-slate-200"
+            >2027 Fall 美國碩士深度評估啟動</span
+          >
+          <span class="text-slate-400 hidden md:inline"
+            >｜ 堅持 1:5 極致師生比，各梯次額滿即止</span
+          >
+        </div>
+        <div class="flex items-center space-x-6 text-slate-300">
+          <button
+            type="button"
+            id="top-line-btn"
+            class="hover:text-gold-400 transition flex items-center gap-1.5 focus:outline-none"
+          >
+            <svg
+              class="w-3.5 h-3.5 text-emerald-400"
+              viewbox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M19.365 9.863c.349.002.634.286.636.634v.013c0 4.962-4.037 9-9 9-1.282 0-2.502-.271-3.606-.759l-4.704 1.344 1.373-4.604C3.411 14.364 3 12.872 3 11.272c0-4.962 4.038-9 9-9 4.962 0 9 4.038 9 9.002v.004l-.001.004c-.002.32-.266.579-.587.581h-1.047z"
+              ></path>
+            </svg>
+            官方 LINE: @052ppkit
+          </button>
+          <span class="text-slate-600 hidden sm:inline">|</span>
+          <span
+            class="hover:text-gold-400 transition hidden sm:inline-flex items-center gap-1"
+            >LINE 即時諮詢已開通</span
+          >
+        </div>
+      </div>
+    </aside>
+
+    <!-- STICKY HEADER -->
+    <header
+      class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 transition-all duration-200"
+    >
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between"
+      >
+        <!-- LOGO -->
+        <a
+          href="index.html"
+          class="flex items-center space-x-3 group ib-header-brand"
+          aria-label="IvyBridge 領航留學 — 返回首頁"
+        >
+          <div
+            class="w-11 h-11 rounded-full bg-ivy-800 flex items-center justify-center shadow-sm overflow-hidden ib-header-crest"
+          >
+            <img
+              src="assets/ivybridge-collegiate-crest-from-original.jpg"
+              alt="IvyBridge 校徽"
+              width="44"
+              height="44"
+              class="block w-full h-full object-contain"
+              decoding="async"
+            />
           </div>
-          <span class="text-[10px] tracking-widest text-slate-500 uppercase font-sans">Bespoke US Admissions</span>
-        </div>
-      </a>
-
-      <!-- DESKTOP NAV -->
-      <nav class="hidden md:flex items-center text-sm font-medium text-slate-600 desktop-navigation" aria-label="主要導覽">
-        <a href="services.html" class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500">服務一覽</a>
-        <a href="study-guide.html" class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500">留學指南</a>
-        <a href="cases.html" class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500">成功案例牆</a>
-        <a href="us-masters-guide.html" class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500">美國留學須知</a>
-        <a href="about.html" class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500" aria-current="page">關於我們</a>
-      </nav>
-
-      <!-- CTA BUTTONS -->
-      <div class="hidden md:flex items-center space-x-4 desktop-actions">
-        <button type="button" id="open-line-modal-btn" class="text-xs font-medium text-ivy-800 hover:text-gold-700 px-3 py-2 border border-slate-200 rounded-md hover:bg-slate-50 transition flex items-center gap-1.5">
-          <svg class="w-4 h-4 text-emerald-600" viewbox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.03 2 11c0 2.87 1.5 5.41 3.84 7.02l-.98 3.63 3.9-1.28C9.8 20.72 10.88 21 12 21c5.52 0 10-4.03 10-9s-4.48-9-10-9z"></path></svg>
-          LINE 快速詢問
-        </button>
-        <a href="contact.html" class="inline-flex items-center justify-center text-xs font-semibold px-4 py-2.5 rounded-md bg-ivy-800 text-white hover:bg-ivy-900 shadow-sm transition">
-          預約 1-on-1 落點評估
-        </a>
-      </div>
-
-      <!-- MOBILE HAMBURGER -->
-      <div class="md:hidden flex items-center compact-menu-toggle">
-        <button type="button" id="mobile-menu-btn" aria-label="開啟導覽選單" class="p-2 rounded-md text-slate-700 hover:text-ivy-800 hover:bg-slate-100 focus:outline-none" aria-controls="mobile-menu" aria-expanded="false">
-          <svg class="w-6 h-6" fill="none" viewbox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
-        </button>
-      </div>
-
-    </div>
-
-    <!-- MOBILE MENU DRAWER -->
-    <div id="mobile-menu" class="hidden md:hidden border-b border-slate-200 bg-white px-4 pt-3 pb-6 space-y-3">
-      <a href="services.html" class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link">服務一覽</a>
-      <a href="study-guide.html" class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link">留學指南</a>
-      <a href="cases.html" class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link">成功案例牆</a>
-      <a href="us-masters-guide.html" class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link">美國留學須知</a>
-      <a href="about.html" class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link" aria-current="page">關於我們</a>
-      <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
-        <button type="button" id="mobile-line-btn" class="w-full text-center py-2.5 px-4 text-sm font-medium border border-slate-300 rounded-md text-slate-800 hover:bg-slate-50">
-          LINE 官方帳號諮詢 · @052ppkit
-        </button>
-        <a href="contact.html" class="w-full text-center py-2.5 px-4 text-sm font-semibold bg-ivy-800 text-white rounded-md hover:bg-ivy-900 mobile-nav-link">
-          預約 1-on-1 落點評估
-        </a>
-      </div>
-    </div>
-  </header>
-
-  <!-- MAIN CONTENT CONTAINER -->
-  <main id="main-content" tabindex="-1"><section id="about-overview" class="ib-site-banner ib-editorial-hero ib-standalone-hero"><span class="ib-editorial-eyebrow">ABOUT IVYBRIDGE</span><h1>真正了解美國升學道路的顧問團隊</h1><p>從真實經歷、專業目標與個別學程出發，提供清晰、透明且個人化的美國碩士申請支持。</p></section><section class="ib-editorial-section ib-about-story" id="our-story"><span class="ib-editorial-eyebrow">OUR STORY · OUR MISSION</span><h2>我們走過這條路，也掌握讓申請更具競爭力的方法。</h2><p class="ib-editorial-lead">從頂尖大學的求學經驗到專業申請規劃，IvyBridge 將經驗轉化為策略，協助你邁向理想名校。</p><div class="ib-about-story-copy"><p>IvyBridge 的申請觀點，建立在團隊對美國高等教育、研究所規劃與職涯探索的親身理解上。我們知道學生除了考量排名與錄取門檻，也經常面臨跨領域、學程適配與畢業後方向的疑問。</p><p>我們希望把申請從單純的文件準備，轉化為更清楚認識自己、評估選擇與規劃未來的過程。無論目標是 Top 30、跨領域進修，或尋找更適合的職涯方向，每個人都值得一份有依據的策略。</p></div><p class="ib-about-story-quote">「我們有信心，協助你挑戰美國頂尖名校。」</p></section>
-<section class="ib-editorial-section ib-about-founders" id="founder-story">
-  <span class="ib-editorial-eyebrow">THE FOUNDER</span>
-  <h2>由親身經歷出發，建立更有方向的申請策略</h2>
-  <article class="ib-team-profile ib-cofounder-card">
-<figure class="ib-cofounder-photo"><img src="assets/ivybridge-founder-portrait.webp" alt="Ecson Hsu，IvyBridge 創辦人專業形象照" width="240" height="360" loading="lazy" decoding="async" /></figure>
-<div class="ib-founder-bio ib-cofounder-bio">
-      <span class="ib-editorial-eyebrow">FOUNDER · ADMISSIONS STRATEGY</span>
-      <h3>Ecson Hsu</h3>
-      <p class="ib-founder-role">創辦人｜申請策略與職涯規劃</p>
-      <p class="ib-editorial-lead">「好的申請，不是把每段經歷寫得更漂亮，而是讓學習背景、申請動機與未來方向形成清楚、有說服力的故事。」</p>
-      <p>Ecson 擁有 Cornell University 與 UC Irvine 的美國高等教育背景，目前任職於 IBM。結合科技業的實務視角，以及約三年的教育諮詢經驗，他重視學生自身的學術條件、學程適配度和長期職涯方向，而非只依照排名選校。</p>
-      <p>在 IvyBridge，他聚焦於個人化背景分析、跨領域申請定位、選校策略及申請文件敘事，協助學生理解自己的優勢與需要補強的地方，做出有依據的申請決策。</p>
-      <dl class="ib-founder-facts">
-        <div><dt>研究所</dt><dd>Cornell University · Computer &amp; Information Science（碩士）</dd></div>
-        <div><dt>大學</dt><dd>University of California, Irvine · Computer &amp; Information Science（學士）</dd></div>
-        <div><dt>現職</dt><dd>IBM · 科技產業</dd></div>
-        <div><dt>教育諮詢</dt><dd>約 3 年經驗 · 申請定位、選校與文書策略</dd></div>
-      </dl>
-      <p class="ib-founder-disclaimer">上述學歷與職涯資訊為創辦人提供。IBM 與所列大學並非 IvyBridge 的合作或背書機構。</p>
-    </div>
-  </article>
-</section>
-<section class="ib-editorial-section ib-about-founders ib-cofounder-section" id="advisor-team">
-  <span class="ib-editorial-eyebrow">CO-FOUNDER</span>
-  <h2>科技職涯視角 × 教育專業</h2>
-  <p class="ib-editorial-lead">我們相信有效的升學規劃需要兼顧個人的長期發展與學習需求，而不只是完成申請流程。</p>
-  <article class="ib-team-profile ib-cofounder-card">
-    <figure class="ib-cofounder-photo"><img src="assets/chloe-wu-cofounder.jpg" alt="Chloe Wu，IvyBridge 共同創辦人專業形象照" width="250" height="375" loading="lazy" decoding="async" /></figure>
-    <div class="ib-cofounder-bio"><span class="ib-editorial-eyebrow">EDUCATION PERSPECTIVE</span><h3>Chloe Wu</h3><p class="ib-founder-role">共同創辦人｜教育領域</p><p>Chloe Wu 具備 University of Pennsylvania（賓夕法尼亞大學）教育相關領域的碩士背景，為 IvyBridge 的團隊帶來教育視角，關注學生的學習需求與個別發展方向。</p><p class="ib-founder-disclaimer">正式學位名稱與其他專業經歷，待確認後再補充。</p></div>
-  </article>
-</section><section class="ib-editorial-section" id="why-ivybridge"><span class="ib-editorial-eyebrow">WHY IVYBRIDGE</span><h2>我們的優勢｜申請之外，更看重你的未來</h2><div class="ib-editorial-grid"><article class="ib-editorial-card"><span class="ib-editorial-eyebrow">01</span><h3>Personalized · 個人化策略</h3><p>從真實背景、經歷與目標出發，建立適合自己的選校與申請定位。</p></article><article class="ib-editorial-card"><span class="ib-editorial-eyebrow">02</span><h3>Transparent · 透明合作</h3><p>清楚說明方案範圍、工作分工與申請節點，讓學生理解每一步的目的。</p></article><article class="ib-editorial-card"><span class="ib-editorial-eyebrow">03</span><h3>Career-Driven · 職涯導向</h3><p>結合先修課、學程內容、產業環境與未來方向，評估學位的長期價值。</p></article><article class="ib-editorial-card"><span class="ib-editorial-eyebrow">04</span><h3>Guidance · 深度陪伴</h3><p>從背景分析到申請文件與送件準備，重視清晰流程、實際回饋與持續溝通。</p></article></div></section><section class="ib-editorial-soft" id="our-process"><div class="ib-editorial-section"><span class="ib-editorial-eyebrow">OUR PROCESS</span><h2>從第一次分析到申請準備</h2><div class="ib-editorial-steps"><div><strong>背景評估</strong><p>了解學習經驗、時程和申請目標。</p></div><div><strong>規劃選校</strong><p>依學程適配、條件與預算建立清單。</p></div><div><strong>準備文書</strong><p>規劃 SOP、CV 與各項要求。</p></div><div><strong>核對申請</strong><p>核對細節；網申協助範圍依方案而定。</p></div></div><p class="ib-editorial-lead">基礎方案由學生自行填寫與提交網申；全程與菁英方案提供網申協助，但學生仍須核對並完成必要的本人聲明。</p></div></section><section class="ib-editorial-section" id="locations"><span class="ib-editorial-eyebrow">WHERE WE WORK</span><h2>跨越時區，服務不同背景的申請者</h2><p class="ib-editorial-lead">主要服務在美國就讀本科的亞洲國際學生，以及在亞洲準備申請美國碩士的學生。顧問合作採線上方式；團隊實際所在地與辦公資訊待確認後補充。</p></section><section class="ib-editorial-section" id="about-consultation"><div class="ib-editorial-cta"><div><h2>讓你的下一步更有方向。</h2><p>整理你的背景與申請需求，了解適合的服務範圍。</p></div><a href="contact.html">查看背景評估方式 →</a></div></section></main><!-- FOOTER -->
-  <footer class="bg-ivy-900 text-slate-400 py-16 border-t border-ivy-800 text-xs">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      
-      <div class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b border-ivy-800/80">
-        
-        <div class="space-y-4 md:col-span-1">
-          <div class="flex items-center space-x-2">
-            <img src="assets/ivybridge-collegiate-crest-from-original.jpg" alt="IvyBridge 校徽" width="40" height="40" class="block w-10 h-10 rounded-full object-contain shrink-0" loading="lazy" decoding="async">
-            <span class="text-base font-bold text-white font-serif tracking-tight">IvyBridge 領航留學</span>
+          <div class="flex flex-col">
+            <div class="flex items-center gap-1.5">
+              <span
+                class="text-xl font-bold tracking-tight text-ivy-800 font-serif"
+                >IvyBridge</span
+              >
+              <span class="text-base font-semibold text-slate-800"
+                >領航留學</span
+              >
+            </div>
+            <span
+              class="text-[10px] tracking-widest text-slate-500 uppercase font-sans"
+              >Bespoke US Admissions</span
+            >
           </div>
-          <p class="text-slate-400 leading-relaxed text-xs">
-            專攻全美 Top 30 與高投報率 STEM 研究所申請的精品留學顧問品牌。以策略引領，用陪伴圓夢。
-          </p>
-          <p class="text-[11px] text-slate-500">
-            © 2026 IvyBridge Admissions Consulting. All Rights Reserved.
-          </p>
+        </a>
+
+        <!-- DESKTOP NAV -->
+        <nav
+          class="hidden md:flex items-center text-sm font-medium text-slate-600 desktop-navigation"
+          aria-label="主要導覽"
+        >
+          <a
+            href="services.html"
+            class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500"
+            >服務一覽</a
+          >
+          <a
+            href="study-guide.html"
+            class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500"
+            >留學指南</a
+          >
+          <a
+            href="cases.html"
+            class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500"
+            >成功案例牆</a
+          >
+          <a
+            href="us-masters-guide.html"
+            class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500"
+            >美國留學須知</a
+          >
+          <a
+            href="about.html"
+            class="hover:text-ivy-800 transition py-2 border-b-2 border-transparent hover:border-gold-500"
+            aria-current="page"
+            >關於我們</a
+          >
+        </nav>
+
+        <!-- CTA BUTTONS -->
+        <div class="hidden md:flex items-center space-x-4 desktop-actions">
+          <button
+            type="button"
+            id="open-line-modal-btn"
+            class="text-xs font-medium text-ivy-800 hover:text-gold-700 px-3 py-2 border border-slate-200 rounded-md hover:bg-slate-50 transition flex items-center gap-1.5"
+          >
+            <svg
+              class="w-4 h-4 text-emerald-600"
+              viewbox="0 0 24 24"
+              fill="currentColor"
+            >
+              <path
+                d="M12 2C6.48 2 2 6.03 2 11c0 2.87 1.5 5.41 3.84 7.02l-.98 3.63 3.9-1.28C9.8 20.72 10.88 21 12 21c5.52 0 10-4.03 10-9s-4.48-9-10-9z"
+              ></path>
+            </svg>
+            LINE 快速詢問
+          </button>
+          <a
+            href="contact.html"
+            class="inline-flex items-center justify-center text-xs font-semibold px-4 py-2.5 rounded-md bg-ivy-800 text-white hover:bg-ivy-900 shadow-sm transition"
+          >
+            預約 1-on-1 落點評估
+          </a>
         </div>
 
-        <div>
-          <h4 class="text-slate-200 font-semibold mb-3 tracking-wide">申請專攻路徑</h4>
-          <ul class="space-y-2">
-            <li><a href="services.html" class="hover:text-gold-400 transition">常春藤 &amp; Top 30 菁英衝刺</a></li>
-            <li><a href="services.html" class="hover:text-gold-400 transition">跨考轉專業 STEM 躍遷</a></li>
-            <li><a href="services.html" class="hover:text-gold-400 transition">低 GPA 逆襲與 Pathway</a></li>
-            <li><a href="services.html" class="hover:text-gold-400 transition">美本留學生專屬深造方案</a></li>
-          </ul>
+        <!-- MOBILE HAMBURGER -->
+        <div class="md:hidden flex items-center compact-menu-toggle">
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            aria-label="開啟導覽選單"
+            class="p-2 rounded-md text-slate-700 hover:text-ivy-800 hover:bg-slate-100 focus:outline-none"
+            aria-controls="mobile-menu"
+            aria-expanded="false"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              viewbox="0 0 24 24"
+              stroke="currentColor"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              ></path>
+            </svg>
+          </button>
         </div>
-
-        <div>
-          <h4 class="text-slate-200 font-semibold mb-3 tracking-wide">核心交付與資源</h4>
-          <ul class="space-y-2">
-            <li><a href="us-masters-guide.html" class="hover:text-gold-400 transition">美國碩士留學須知</a></li><li><a href="study-guide.html#guide-start" class="hover:text-gold-400 transition">留學美國 OPT / CPT 優勢</a></li>
-            <li><a href="cases.html" class="hover:text-gold-400 transition">2026 名校成功案例庫</a></li>
-            <li><a href="study-guide.html" class="hover:text-gold-400 transition">18 個月留學申請甘特時程</a></li>
-            <li><a href="study-guide.html" class="hover:text-gold-400 transition">美國各區學費與生活費試算</a></li>
-          </ul>
-        </div>
-
-        <div>
-          <h4 class="text-slate-200 font-semibold mb-3 tracking-wide">官方諮詢與預約</h4>
-          <ul class="space-y-2 text-slate-400">
-            <li>諮詢專線：<a href="tel:+15622682586" class="hover:text-gold-400 transition">562-268-2586</a></li>
-            <li>LINE 官方：<a href="https://line.me/R/ti/p/%40052ppkit" target="_blank" rel="noopener noreferrer" class="hover:text-gold-400 transition">@052ppkit</a></li>
-            <li>諮詢信箱：<a href="mailto:ivybridgeadvisory@gmail.com" class="hover:text-gold-400 transition break-all">ivybridgeadvisory@gmail.com</a></li>
-            <li>聯絡地址：28-16 Jackson Ave, New York City, NY 11101</li>
-          </ul>
-        </div>
-
       </div>
 
-      <div class="pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 gap-4">
-        <div>
-          嚴正聲明：IvyBridge 為獨立高階顧問工作室，非任何外國學校之代理招生機構，100% 絕不收受海外佣金回扣。
-        </div>
-        <div class="flex space-x-6">
-          <button type="button" id="privacy-link" class="hover:text-slate-300 transition">隱私權政策與服務責任條款</button>
-          <a href="#main-content" class="hover:text-slate-300 transition">回到頂部 ↑</a>
+      <!-- MOBILE MENU DRAWER -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden border-b border-slate-200 bg-white px-4 pt-3 pb-6 space-y-3"
+      >
+        <a
+          href="services.html"
+          class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link"
+          >服務一覽</a
+        >
+        <a
+          href="study-guide.html"
+          class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link"
+          >留學指南</a
+        >
+        <a
+          href="cases.html"
+          class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link"
+          >成功案例牆</a
+        >
+        <a
+          href="us-masters-guide.html"
+          class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link"
+          >美國留學須知</a
+        >
+        <a
+          href="about.html"
+          class="block py-2 text-base font-medium text-slate-700 hover:text-ivy-800 mobile-nav-link"
+          aria-current="page"
+          >關於我們</a
+        >
+        <div class="pt-3 border-t border-slate-100 flex flex-col gap-2">
+          <button
+            type="button"
+            id="mobile-line-btn"
+            class="w-full text-center py-2.5 px-4 text-sm font-medium border border-slate-300 rounded-md text-slate-800 hover:bg-slate-50"
+          >
+            LINE 官方帳號諮詢 · @052ppkit
+          </button>
+          <a
+            href="contact.html"
+            class="w-full text-center py-2.5 px-4 text-sm font-semibold bg-ivy-800 text-white rounded-md hover:bg-ivy-900 mobile-nav-link"
+          >
+            預約 1-on-1 落點評估
+          </a>
         </div>
       </div>
+    </header>
 
-    </div>
-  </footer>
+    <!-- MAIN CONTENT CONTAINER -->
+    <main id="main-content" tabindex="-1">
+      <section
+        id="about-overview"
+        class="ib-site-banner ib-editorial-hero ib-standalone-hero"
+      >
+        <span class="ib-editorial-eyebrow">ABOUT IVYBRIDGE</span>
+        <h1>真正了解美國升學道路的顧問團隊</h1>
+        <p>
+          從真實經歷、專業目標與個別學程出發，提供清晰、透明且個人化的美國碩士申請支持。
+        </p>
+      </section>
+      <section class="ib-editorial-section ib-about-story" id="our-story">
+        <span class="ib-editorial-eyebrow">OUR STORY · OUR MISSION</span>
+        <h2>我們走過這條路，也掌握讓申請更具競爭力的方法。</h2>
+        <p class="ib-editorial-lead">
+          從頂尖大學的求學經驗到專業申請規劃，IvyBridge
+          將經驗轉化為策略，協助你邁向理想名校。
+        </p>
+        <div class="ib-about-story-copy">
+          <p>
+            IvyBridge
+            的申請觀點，建立在團隊對美國高等教育、研究所規劃與職涯探索的親身理解上。我們知道學生除了考量排名與錄取門檻，也經常面臨跨領域、學程適配與畢業後方向的疑問。
+          </p>
+          <p>
+            我們希望把申請從單純的文件準備，轉化為更清楚認識自己、評估選擇與規劃未來的過程。無論目標是
+            Top
+            30、跨領域進修，或尋找更適合的職涯方向，每個人都值得一份有依據的策略。
+          </p>
+        </div>
+        <p class="ib-about-story-quote">
+          「我們有信心，協助你挑戰美國頂尖名校。」
+        </p>
+      </section>
+      <section
+        class="ib-editorial-section ib-about-founders"
+        id="founder-story"
+      >
+        <span class="ib-editorial-eyebrow">THE FOUNDER</span>
+        <h2>由親身經歷出發，建立更有方向的申請策略</h2>
+        <article class="ib-team-profile ib-cofounder-card">
+          <figure class="ib-cofounder-photo">
+            <img
+              src="assets/ivybridge-founder-portrait.jpg"
+              alt="Ecson Hsu，IvyBridge 創辦人專業形象照"
+              width="240"
+              height="360"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="ib-founder-bio ib-cofounder-bio">
+            <span class="ib-editorial-eyebrow"
+              >FOUNDER · ADMISSIONS STRATEGY</span
+            >
+            <h3>Ecson Hsu</h3>
+            <p class="ib-founder-role">創辦人｜申請策略與職涯規劃</p>
+            <p class="ib-editorial-lead">
+              「好的申請，不是把每段經歷寫得更漂亮，而是讓學習背景、申請動機與未來方向形成清楚、有說服力的故事。」
+            </p>
+            <p>
+              Ecson 擁有 Cornell University 與 UC Irvine
+              的美國高等教育背景，目前任職於
+              IBM。結合科技業的實務視角，以及約三年的教育諮詢經驗，他重視學生自身的學術條件、學程適配度和長期職涯方向，而非只依照排名選校。
+            </p>
+            <p>
+              在
+              IvyBridge，他聚焦於個人化背景分析、跨領域申請定位、選校策略及申請文件敘事，協助學生理解自己的優勢與需要補強的地方，做出有依據的申請決策。
+            </p>
+            <dl class="ib-founder-facts">
+              <div>
+                <dt>研究所</dt>
+                <dd>
+                  Cornell University · Computer &amp; Information
+                  Science（碩士）
+                </dd>
+              </div>
+              <div>
+                <dt>大學</dt>
+                <dd>
+                  University of California, Irvine · Computer &amp; Information
+                  Science（學士）
+                </dd>
+              </div>
+              <div>
+                <dt>現職</dt>
+                <dd>IBM · 科技產業</dd>
+              </div>
+              <div>
+                <dt>教育諮詢</dt>
+                <dd>約 3 年經驗 · 申請定位、選校與文書策略</dd>
+              </div>
+            </dl>
+            <p class="ib-founder-disclaimer">
+              上述學歷與職涯資訊為創辦人提供。IBM 與所列大學並非 IvyBridge
+              的合作或背書機構。
+            </p>
+          </div>
+        </article>
+      </section>
+      <section
+        class="ib-editorial-section ib-about-founders ib-cofounder-section"
+        id="advisor-team"
+      >
+        <span class="ib-editorial-eyebrow">CO-FOUNDER</span>
+        <h2>科技職涯視角 × 教育專業</h2>
+        <p class="ib-editorial-lead">
+          我們相信有效的升學規劃需要兼顧個人的長期發展與學習需求，而不只是完成申請流程。
+        </p>
+        <article class="ib-team-profile ib-cofounder-card">
+          <figure class="ib-cofounder-photo">
+            <img
+              src="assets/chloe-wu-cofounder.jpg"
+              alt="Chloe Wu，IvyBridge 共同創辦人專業形象照"
+              width="250"
+              height="375"
+              loading="lazy"
+              decoding="async"
+            />
+          </figure>
+          <div class="ib-cofounder-bio">
+            <span class="ib-editorial-eyebrow">EDUCATION PERSPECTIVE</span>
+            <h3>Chloe Wu</h3>
+            <p class="ib-founder-role">共同創辦人｜教育領域</p>
+            <p>
+              Chloe Wu 具備 University of
+              Pennsylvania（賓夕法尼亞大學）教育相關領域的碩士背景，為 IvyBridge
+              的團隊帶來教育視角，關注學生的學習需求與個別發展方向。
+            </p>
+            <p class="ib-founder-disclaimer">
+              正式學位名稱與其他專業經歷，待確認後再補充。
+            </p>
+          </div>
+        </article>
+      </section>
+      <section class="ib-editorial-section" id="why-ivybridge">
+        <span class="ib-editorial-eyebrow">WHY IVYBRIDGE</span>
+        <h2>我們的優勢｜申請之外，更看重你的未來</h2>
+        <div class="ib-editorial-grid">
+          <article class="ib-editorial-card">
+            <span class="ib-editorial-eyebrow">01</span>
+            <h3>Personalized · 個人化策略</h3>
+            <p>從真實背景、經歷與目標出發，建立適合自己的選校與申請定位。</p>
+          </article>
+          <article class="ib-editorial-card">
+            <span class="ib-editorial-eyebrow">02</span>
+            <h3>Transparent · 透明合作</h3>
+            <p>
+              清楚說明方案範圍、工作分工與申請節點，讓學生理解每一步的目的。
+            </p>
+          </article>
+          <article class="ib-editorial-card">
+            <span class="ib-editorial-eyebrow">03</span>
+            <h3>Career-Driven · 職涯導向</h3>
+            <p>
+              結合先修課、學程內容、產業環境與未來方向，評估學位的長期價值。
+            </p>
+          </article>
+          <article class="ib-editorial-card">
+            <span class="ib-editorial-eyebrow">04</span>
+            <h3>Guidance · 深度陪伴</h3>
+            <p>
+              從背景分析到申請文件與送件準備，重視清晰流程、實際回饋與持續溝通。
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="ib-editorial-soft" id="our-process">
+        <div class="ib-editorial-section">
+          <span class="ib-editorial-eyebrow">OUR PROCESS</span>
+          <h2>從第一次分析到申請準備</h2>
+          <div class="ib-editorial-steps">
+            <div>
+              <strong>背景評估</strong>
+              <p>了解學習經驗、時程和申請目標。</p>
+            </div>
+            <div>
+              <strong>規劃選校</strong>
+              <p>依學程適配、條件與預算建立清單。</p>
+            </div>
+            <div>
+              <strong>準備文書</strong>
+              <p>規劃 SOP、CV 與各項要求。</p>
+            </div>
+            <div>
+              <strong>核對申請</strong>
+              <p>核對細節；網申協助範圍依方案而定。</p>
+            </div>
+          </div>
+          <p class="ib-editorial-lead">
+            基礎方案由學生自行填寫與提交網申；全程與菁英方案提供網申協助，但學生仍須核對並完成必要的本人聲明。
+          </p>
+        </div>
+      </section>
+      <section class="ib-editorial-section" id="locations">
+        <span class="ib-editorial-eyebrow">WHERE WE WORK</span>
+        <h2>跨越時區，服務不同背景的申請者</h2>
+        <p class="ib-editorial-lead">
+          主要服務在美國就讀本科的亞洲國際學生，以及在亞洲準備申請美國碩士的學生。顧問合作採線上方式；團隊實際所在地與辦公資訊待確認後補充。
+        </p>
+      </section>
+      <section class="ib-editorial-section" id="about-consultation">
+        <div class="ib-editorial-cta">
+          <div>
+            <h2>讓你的下一步更有方向。</h2>
+            <p>整理你的背景與申請需求，了解適合的服務範圍。</p>
+          </div>
+          <a href="contact.html">查看背景評估方式 →</a>
+        </div>
+      </section>
+    </main>
+    <!-- FOOTER -->
+    <footer
+      class="bg-ivy-900 text-slate-400 py-16 border-t border-ivy-800 text-xs"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div
+          class="grid grid-cols-1 md:grid-cols-4 gap-8 pb-12 border-b border-ivy-800/80"
+        >
+          <div class="space-y-4 md:col-span-1">
+            <div class="flex items-center space-x-2">
+              <img
+                src="assets/ivybridge-collegiate-crest-from-original.jpg"
+                alt="IvyBridge 校徽"
+                width="40"
+                height="40"
+                class="block w-10 h-10 rounded-full object-contain shrink-0"
+                loading="lazy"
+                decoding="async"
+              />
+              <span
+                class="text-base font-bold text-white font-serif tracking-tight"
+                >IvyBridge 領航留學</span
+              >
+            </div>
+            <p class="text-slate-400 leading-relaxed text-xs">
+              專攻全美 Top 30 與高投報率 STEM
+              研究所申請的精品留學顧問品牌。以策略引領，用陪伴圓夢。
+            </p>
+            <p class="text-[11px] text-slate-500">
+              © 2026 IvyBridge Admissions Consulting. All Rights Reserved.
+            </p>
+          </div>
 
-  <!-- MODAL: LINE / PRIVACY / NOTICE MODAL -->
-  <div id="general-notice-modal" class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-label="資訊提示">
-    <div class="bg-white rounded-xl max-w-md w-full p-6 shadow-2xl border border-slate-200 text-left">
-      <h3 id="notice-modal-title" class="text-base font-bold text-ivy-900 font-serif mb-2">LINE 官方帳號諮詢</h3>
-      <div id="notice-modal-body" class="text-xs text-slate-600 leading-relaxed space-y-2">
-          <p>歡迎加入 IvyBridge 官方 LINE，帳號 ID：<strong class="text-ivy-800">@052ppkit</strong>（含 @）。</p>
-          <p>掃描下方 QR Code 或點選「加入 LINE 官方帳號」，即可透過 LINE 聯繫我們。</p>
+          <div>
+            <h4 class="text-slate-200 font-semibold mb-3 tracking-wide">
+              申請專攻路徑
+            </h4>
+            <ul class="space-y-2">
+              <li>
+                <a href="services.html" class="hover:text-gold-400 transition"
+                  >常春藤 &amp; Top 30 菁英衝刺</a
+                >
+              </li>
+              <li>
+                <a href="services.html" class="hover:text-gold-400 transition"
+                  >跨考轉專業 STEM 躍遷</a
+                >
+              </li>
+              <li>
+                <a href="services.html" class="hover:text-gold-400 transition"
+                  >低 GPA 逆襲與 Pathway</a
+                >
+              </li>
+              <li>
+                <a href="services.html" class="hover:text-gold-400 transition"
+                  >美本留學生專屬深造方案</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-slate-200 font-semibold mb-3 tracking-wide">
+              核心交付與資源
+            </h4>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="us-masters-guide.html"
+                  class="hover:text-gold-400 transition"
+                  >美國碩士留學須知</a
+                >
+              </li>
+              <li>
+                <a
+                  href="study-guide.html#guide-start"
+                  class="hover:text-gold-400 transition"
+                  >留學美國 OPT / CPT 優勢</a
+                >
+              </li>
+              <li>
+                <a href="cases.html" class="hover:text-gold-400 transition"
+                  >2026 名校成功案例庫</a
+                >
+              </li>
+              <li>
+                <a
+                  href="study-guide.html"
+                  class="hover:text-gold-400 transition"
+                  >18 個月留學申請甘特時程</a
+                >
+              </li>
+              <li>
+                <a
+                  href="study-guide.html"
+                  class="hover:text-gold-400 transition"
+                  >美國各區學費與生活費試算</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <div>
+            <h4 class="text-slate-200 font-semibold mb-3 tracking-wide">
+              官方諮詢與預約
+            </h4>
+            <ul class="space-y-2 text-slate-400">
+              <li>
+                諮詢專線：<a
+                  href="tel:+15622682586"
+                  class="hover:text-gold-400 transition"
+                  >562-268-2586</a
+                >
+              </li>
+              <li>
+                LINE 官方：<a
+                  href="https://line.me/R/ti/p/%40052ppkit"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="hover:text-gold-400 transition"
+                  >@052ppkit</a
+                >
+              </li>
+              <li>
+                諮詢信箱：<a
+                  href="mailto:ivybridgeadvisory@gmail.com"
+                  class="hover:text-gold-400 transition break-all"
+                  >ivybridgeadvisory@gmail.com</a
+                >
+              </li>
+              <li>聯絡地址：28-16 Jackson Ave, New York City, NY 11101</li>
+            </ul>
+          </div>
+        </div>
+
+        <div
+          class="pt-8 flex flex-col sm:flex-row justify-between items-center text-[11px] text-slate-500 gap-4"
+        >
+          <div>
+            嚴正聲明：IvyBridge
+            為獨立高階顧問工作室，非任何外國學校之代理招生機構，100%
+            絕不收受海外佣金回扣。
+          </div>
+          <div class="flex space-x-6">
+            <button
+              type="button"
+              id="privacy-link"
+              class="hover:text-slate-300 transition"
+            >
+              隱私權政策與服務責任條款
+            </button>
+            <a href="#main-content" class="hover:text-slate-300 transition"
+              >回到頂部 ↑</a
+            >
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- MODAL: LINE / PRIVACY / NOTICE MODAL -->
+    <div
+      id="general-notice-modal"
+      class="hidden fixed inset-0 z-50 overflow-y-auto bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4"
+      role="dialog"
+      aria-modal="true"
+      aria-label="資訊提示"
+    >
+      <div
+        class="bg-white rounded-xl max-w-md w-full p-6 shadow-2xl border border-slate-200 text-left"
+      >
+        <h3
+          id="notice-modal-title"
+          class="text-base font-bold text-ivy-900 font-serif mb-2"
+        >
+          LINE 官方帳號諮詢
+        </h3>
+        <div
+          id="notice-modal-body"
+          class="text-xs text-slate-600 leading-relaxed space-y-2"
+        >
+          <p>
+            歡迎加入 IvyBridge 官方 LINE，帳號 ID：<strong class="text-ivy-800"
+              >@052ppkit</strong
+            >（含 @）。
+          </p>
+          <p>
+            掃描下方 QR Code 或點選「加入 LINE 官方帳號」，即可透過 LINE
+            聯繫我們。
+          </p>
           <div class="flex flex-col items-center gap-3 pt-3">
-            <a href="https://line.me/R/ti/p/%40052ppkit" target="_blank" rel="noopener noreferrer" aria-label="透過 LINE 加入 IvyBridge 官方帳號"><img src="https://qr-official.line.me/gs/M_052ppkit_GW.png?oat_content=qr" width="208" height="208" alt="IvyBridge 官方 LINE @052ppkit 加入好友 QR Code" class="mx-auto max-w-full rounded-lg bg-white p-2 border border-slate-200" loading="lazy" decoding="async"></a>
-            <a href="https://line.me/R/ti/p/%40052ppkit" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center rounded-md bg-emerald-600 text-white font-semibold px-5 py-3 hover:bg-emerald-700">加入 LINE 官方帳號 →</a>
+            <a
+              href="https://line.me/R/ti/p/%40052ppkit"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="透過 LINE 加入 IvyBridge 官方帳號"
+              ><img
+                src="https://qr-official.line.me/gs/M_052ppkit_GW.png?oat_content=qr"
+                width="208"
+                height="208"
+                alt="IvyBridge 官方 LINE @052ppkit 加入好友 QR Code"
+                class="mx-auto max-w-full rounded-lg bg-white p-2 border border-slate-200"
+                loading="lazy"
+                decoding="async"
+            /></a>
+            <a
+              href="https://line.me/R/ti/p/%40052ppkit"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center justify-center rounded-md bg-emerald-600 text-white font-semibold px-5 py-3 hover:bg-emerald-700"
+              >加入 LINE 官方帳號 →</a
+            >
           </div>
         </div>
-      <div class="mt-6 flex justify-end">
-        <button type="button" id="close-notice-modal" class="px-4 py-2 bg-ivy-800 text-white rounded text-xs font-semibold hover:bg-ivy-900">
-          了解，我知道了
-        </button>
+        <div class="mt-6 flex justify-end">
+          <button
+            type="button"
+            id="close-notice-modal"
+            class="px-4 py-2 bg-ivy-800 text-white rounded text-xs font-semibold hover:bg-ivy-900"
+          >
+            了解，我知道了
+          </button>
+        </div>
       </div>
     </div>
-  </div>
 
-  <!-- JAVASCRIPT: Full Interaction Logic -->
-  <script src="assets/app.js" defer></script><script src="assets/language.js" defer></script>
-  <!-- Vercel Web Analytics: static HTML integration -->
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
-<script defer src="assets/site-structure.js"></script></body>
+    <!-- JAVASCRIPT: Full Interaction Logic -->
+    <script src="assets/app.js" defer></script>
+    <script src="assets/language.js" defer></script>
+    <!-- Vercel Web Analytics: static HTML integration -->
+    <script>
+      window.va =
+        window.va ||
+        function () {
+          (window.vaq = window.vaq || []).push(arguments);
+        };
+    </script>
+    <script defer src="/_vercel/insights/script.js"></script>
+    <script defer src="assets/site-structure.js"></script>
+  </body>
 </html>
