@@ -390,3 +390,7 @@ html[lang="en"] .ib-plan[data-plan="elite"]{background:#fffaf1;border:2px solid 
 .ib-cofounder-photo img{display:block;width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;object-position:center top}
 .ib-cofounder-bio{min-width:0}
 @media(max-width:650px){.ib-cofounder-card{grid-template-columns:1fr!important;gap:22px!important}.ib-cofounder-photo{max-width:260px;width:100%;margin:0 auto}}
+
+/* Student Portal header action, enabled only after the separate app passes review. */
+.ib-portal-entry{display:inline-flex;align-items:center;justify-content:center;white-space:nowrap;padding:7px 11px;border:1px solid #c5a880;border-radius:6px;color:#112e4a;font-size:12px;font-weight:650;text-decoration:none;line-height:1.5}
+.ib-portal-entry:hover{background:#f4f7fa}.ib-portal-entry:focus-visible{outline:2px solid #c5a880;outline-offset:3px}
