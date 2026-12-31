@@ -79,3 +79,25 @@
  }
  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
 })();
+
+/* Portal entry: keep off until separate portal project and auth have passed owner QA.
+   Enabling this single gate adds the same action to the existing bilingual navigation. */
+(function(){
+ 'use strict';
+ const PORTAL_URL = ""; // After approved launch: https://portal.ivybridgeadvisory.org/
+ if(!PORTAL_URL)return;
+ const init=()=>{
+  const en=document.documentElement.lang==='en';
+  const label=en?'Student Portal':'學生專區';
+  const header=document.querySelector('body > header');if(!header)return;
+  const desktop=header.querySelector('.desktop-actions')||header.querySelector('nav');
+  const mobile=header.querySelector('#mobile-menu .flex-col')||header.querySelector('#mobile-menu');
+  for(const target of new Set([desktop,mobile].filter(Boolean))){
+   if(target.querySelector('[data-ib-portal-link]'))continue;
+   const link=document.createElement('a');link.href=PORTAL_URL;link.textContent=label;
+   link.dataset.ibPortalLink='';link.className='ib-portal-entry';link.setAttribute('aria-label',label);
+   target.appendChild(link);
+  }
+ };
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init,{once:true});else init();
+})();
