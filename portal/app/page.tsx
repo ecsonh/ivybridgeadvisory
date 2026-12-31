@@ -1,2 +1,4 @@
 import Workspace from "./workspace";
-export default function Page(){return <Workspace demo={false}/>}
+export default function Page() {
+  return <Workspace demo={false} />;
+}

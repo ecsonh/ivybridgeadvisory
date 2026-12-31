@@ -59,6 +59,7 @@ create table public.appointments (
  scheduled_at timestamptz,status text not null default 'requested' check(status in ('requested','confirmed','completed','cancelled')),
  meet_url text check(meet_url is null or meet_url like 'https://meet.google.com/%'),
  calendar_event_id text unique, summary text not null default '',
+ created_at timestamptz not null default now(), notification_accepted_at timestamptz,
  check(status not in ('confirmed','completed') or (scheduled_at is not null and advisor_id is not null and meet_url is not null))
 );
 create table public.calendar_claims(
@@ -90,6 +91,8 @@ create index on public.tasks(student_id);
 create index on public.documents(student_id);
 create unique index document_version_unique on public.documents(student_id,coalesce(application_id,'00000000-0000-0000-0000-000000000000'::uuid),kind,version);
 create index on public.appointments(student_id);
+create unique index appointment_pending_time on public.appointments(student_id,preferred_at) where status='requested';
+create unique index appointment_unique_meet on public.appointments(meet_url) where meet_url is not null;
 -- Private authorization helpers. Definer functions only return booleans/role and use a fixed search path;
 -- clients cannot write profiles/role assignments except an authenticated admin.
 create or replace function public.my_role() returns text language sql stable security definer set search_path='' as $$
@@ -138,7 +141,7 @@ create policy docs_read on public.documents for select to authenticated using(pu
 create policy docs_insert on public.documents for insert to authenticated with check(public.can_read_student(student_id) and status='uploaded' and feedback='');
 create policy docs_update on public.documents for update to authenticated using(public.is_staff_for(student_id)) with check(public.is_staff_for(student_id));
 create policy meetings_read on public.appointments for select to authenticated using(public.can_read_student(student_id));
-create policy meetings_insert on public.appointments for insert to authenticated with check(public.can_read_student(student_id) and public.can_select_advisor(student_id,advisor_id) and status='requested' and scheduled_at is null and meet_url is null and calendar_event_id is null and summary='' and preferred_at>now());
+create policy meetings_insert on public.appointments for insert to authenticated with check(public.can_read_student(student_id) and public.can_select_advisor(student_id,advisor_id) and status='requested' and scheduled_at is null and meet_url is null and calendar_event_id is null and summary='' and preferred_at>now() and created_at=now() and notification_accepted_at is null);
 create policy meetings_update on public.appointments for update to authenticated using(public.can_read_student(student_id)) with check(public.can_read_student(student_id) and public.can_select_advisor(student_id,advisor_id));
 -- Row ownership and sensitive fields remain server-controlled even via raw REST requests.
 create or replace function public.guard_update() returns trigger language plpgsql set search_path='' as $$
